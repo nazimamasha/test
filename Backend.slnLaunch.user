@@ -1,0 +1,27 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Lighthouse\\Lighthouse.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ApiNode\\ApiNode.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "FrontNode\\FrontNode.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "UserNode\\UserNode.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "SlotNode\\SlotNode.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
